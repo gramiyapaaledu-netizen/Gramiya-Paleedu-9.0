@@ -1,0 +1,406 @@
+/* =========================
+   MILK COLLECTION PAGE
+========================= */
+
+.collection-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.collection-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.collection-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary-blue-dark);
+  margin: 0;
+}
+
+/* =========================
+   SESSION TOGGLE
+========================= */
+
+.session-toggle {
+  display: flex;
+  background: #f0f4f8;
+  padding: 3px;
+  border-radius: 6px;
+  border: 2px solid var(--border-color);
+}
+
+.session-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.session-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.session-btn.morning.active {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: white;
+  box-shadow: var(--shadow-sm);
+}
+
+.session-btn.evening.active {
+  background: linear-gradient(135deg, #0056b3, #003d80);
+  color: white;
+  box-shadow: var(--shadow-sm);
+}
+
+/* =========================
+   SUMMARY CARDS
+========================= */
+
+.collection-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.summary-card {
+  background: var(--bg-card);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.summary-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000;
+}
+
+.summary-label {
+  font-size: 13px;
+  color: var(--text-muted);
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+/* =========================
+   FORM CARD
+========================= */
+
+.collection-form-card {
+  background: var(--bg-card);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.collection-form-card h3 {
+  margin: 0 0 16px;
+  color: var(--primary-blue-dark);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* =========================
+   FORM GRID
+========================= */
+
+.collection-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+  align-items: end;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form-label,
+.form-group label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary-blue-dark);
+}
+
+.form-input,
+.form-select,
+.form-group input,
+.form-group select {
+  background: #fff;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+  color: #000;
+  font-size: 14px;
+  font-weight: 500;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-group input:focus,
+.form-group select:focus {
+  border-color: var(--primary-blue);
+}
+
+/* =========================
+   CALCULATED FIELDS
+========================= */
+
+.calculated-field {
+  background: var(--primary-blue-light) !important;
+  border-color: rgba(0, 86, 179, 0.25) !important;
+  color: var(--primary-blue-dark) !important;
+  font-weight: 700 !important;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn-add-entry {
+  background: var(--primary-blue);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  padding: 10px 16px;
+  height: 40px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-add-entry:hover {
+  background: var(--primary-blue-dark);
+}
+
+.btn-add-entry svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* =========================
+   RECORDS CARD
+========================= */
+
+.records-card {
+  background: var(--bg-card);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.records-header {
+  padding: 16px 20px;
+  background: #f0f4f8;
+  border-bottom: 2px solid var(--border-color);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.records-header h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--primary-blue-dark);
+}
+
+/* =========================
+   DATE FILTER
+========================= */
+
+.date-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.date-filter input {
+  background: white;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  font-size: 13px;
+  outline: none;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.records-table-container {
+  overflow-x: auto;
+}
+
+.records-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.records-table th {
+  background: #f8fafc;
+  color: var(--primary-blue-dark);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+
+  padding: 12px 16px;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.records-table td {
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #000;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.records-table tbody tr:hover td {
+  background: var(--primary-blue-light);
+}
+
+.records-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* =========================
+   TOTAL ROW
+========================= */
+
+.total-row td {
+  background: #f0f4f8 !important;
+  font-weight: 700;
+  border-top: 2px solid var(--border-color);
+}
+
+.records-table tfoot td {
+  background: #f0f4f8;
+  font-weight: 700;
+}
+
+/* =========================
+   SESSION BADGE
+========================= */
+
+.session-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+  padding: 4px 8px;
+  border-radius: 4px;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.session-badge.morning {
+  background: #fff7ed;
+  color: #ea580c;
+  border: 1px solid rgba(234, 88, 12, .2);
+}
+
+.session-badge.evening {
+  background: #eff6ff;
+  color: #2563eb;
+  border: 1px solid rgba(37, 99, 235, .2);
+}
+
+/* =========================
+   AMOUNT COLUMN
+========================= */
+
+.amount-cell {
+  color: var(--accent-green) !important;
+  font-weight: 700;
+}
+
+/* =========================
+   EMPTY TABLE
+========================= */
+
+.empty-row {
+  text-align: center;
+  padding: 30px !important;
+  color: var(--text-muted);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+  .collection-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .collection-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .session-toggle {
+    width: 100%;
+  }
+
+  .session-btn {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .records-header {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .collection-form {
+    grid-template-columns: 1fr;
+  }
+}

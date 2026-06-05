@@ -1,0 +1,342 @@
+export const translations = {
+  en: {
+    // App
+    appName: "Gramiya Paaledu",
+    appSubtitle: "Cooperative Society Management System",
+    version: "Ver: 2.0.0",
+    
+    // Login
+    loginTitle: "Welcome Back",
+    loginSubtitle: "Sign in to your society account",
+    societyCode: "Society Code",
+    selectSociety: "Select Society",
+    username: "Username",
+    password: "Password",
+    login: "Sign In",
+    rememberMe: "Remember me",
+    forgotPassword: "Forgot password?",
+    
+    // Sidebar Navigation
+    dashboard: "Dashboard",
+    members: "Members",
+    milkCollection: "Milk Collection",
+    purchaseRecords: "Purchase Records",
+    accountingRecords1: "Accounting Records 1",
+    accountingRecords2: "Accounting Records 2",
+    generalSettings: "General Settings",
+    purchaseSettings: "Purchase Settings",
+    createDeductions: "Create Deductions",
+    salesPrice: "Sales Price",
+    priceList: "Price List",
+    accountingSettings: "Accounting Settings",
+    purchaseRegisters: "Purchase Registers",
+    accountingRegisters: "Accounting Registers",
+    salesPage: "Sales Page",
+    cashDistribution: "Cash Distribution",
+    
+    // Section headers
+    records: "Records",
+    settings: "Settings",
+    registers: "Registers",
+    transactions: "Transactions",
+    
+    // Members
+    memberNumber: "Member No.",
+    memberName: "Member Name",
+    searchMember: "Search member...",
+    membersVendors: "Members & Vendors",
+    memberTab: "Members",
+    vendorTab: "Vendors",
+    totalMembers: "Total Members",
+    
+    // Member Detail Tabs
+    general: "General",
+    memberDetails: "Member",
+    banking: "Banking",
+    contact: "Contact",
+    deductions: "Deductions",
+    allDetails: "All",
+    
+    // General Tab
+    accountNo: "Account No.",
+    accountHolderName: "Account Holder Name",
+    bank: "Bank",
+    hasAccountInBank: "Has bank account?",
+    yes: "Yes",
+    no: "No",
+    createNewAccount: "Create New Account",
+    
+    // Member Tab
+    memberNameEn: "Member Name (English)",
+    memberNameTa: "Member Name (Tamil)",
+    milkCollectionPlace: "Milk Collection Place",
+    changeMilkPlace: "Change Milk Place",
+    fatherHusbandName: "Father/Husband Name",
+    fatherHusbandNameTa: "Father/Husband Name (Tamil)",
+    dpuMember: "DPU Member",
+    dpuNumber: "DPU Number",
+    
+    // Deductions Tab (Member details)
+    birthDate: "Birth Date",
+    societyJoinDate: "Society Join Date",
+    gender: "Gender",
+    category: "Category",
+    male: "Male",
+    female: "Female",
+    other: "Other",
+    occupation: "Occupation",
+    wardName: "Ward Name",
+    wardRelation: "Ward Relation",
+    shareCount: "Share Count",
+    shareAmount: "Share Amount",
+    isMilkPourer: "Is Milk Pourer?",
+    registerAsMember: "Register this member for digital certificate",
+    
+    // Banking Tab
+    bankName: "Bank Name",
+    branchName: "Branch Name",
+    accountType: "Account Type",
+    ifscCode: "IFSC Code",
+    savings: "Savings",
+    current: "Current",
+    
+    // Contact Tab
+    mobileNumber: "Mobile Number",
+    altMobileNumber: "Alt. Mobile Number",
+    email: "Email Address",
+    address: "Address",
+    village: "Village",
+    district: "District",
+    state: "State",
+    pincode: "Pincode",
+    
+    // Loans
+    loan: "Loan",
+    loanAccountNo: "Loan Account No.",
+    loanAccountHolder: "Loan Account Holder",
+    loanAmount: "Loan Amount",
+    loanBank: "Bank",
+    
+    // Actions
+    save: "Save",
+    delete: "Delete",
+    print: "Print",
+    exit: "Exit",
+    edit: "Edit",
+    cancel: "Cancel",
+    search: "Search",
+    viewList: "View List",
+    
+    // Dashboard
+    welcomeMessage: "Welcome to Gramiya Paaledu",
+    todaysSummary: "Today's Summary",
+    totalMembersCount: "Total Members",
+    activeLoans: "Active Loans",
+    todayCollection: "Today's Collection",
+    totalMilk: "Total Milk (Ltrs)",
+    avgFat: "Avg. Fat %",
+    totalAmount: "Total Amount",
+    recentActivity: "Recent Activity",
+    quickActions: "Quick Actions",
+    addNewMember: "Add New Member",
+    enterCollection: "Enter Collection",
+    viewReports: "View Reports",
+    manageLoan: "Manage Loans",
+    
+    // Milk Collection
+    milkCollectionTitle: "Milk Collection Entry",
+    session: "Session",
+    morning: "Morning",
+    evening: "Evening",
+    date: "Date",
+    selectMember: "Select Member",
+    quantity: "Quantity (Ltrs)",
+    fatPercentage: "Fat %",
+    snfPercentage: "SNF %",
+    rate: "Rate (₹/Ltr)",
+    amount: "Amount (₹)",
+    addEntry: "Add Entry",
+    collectionRecords: "Collection Records",
+    todaysCollection: "Today's Collection",
+    totalLiters: "Total Liters",
+    avgFatPercent: "Avg Fat %",
+    
+    // Misc
+    comingSoon: "Coming Soon",
+    logout: "Logout",
+    profile: "Profile",
+    language: "Language",
+    noData: "No data available",
+    loading: "Loading...",
+  },
+  ta: {
+    // App
+    appName: "கிராமிய பால்சேடு",
+    appSubtitle: "கூட்டுறவு சங்க மேலாண்மை அமைப்பு",
+    version: "பதிப்பு: 2.0.0",
+    
+    // Login
+    loginTitle: "வரவேற்கிறோம்",
+    loginSubtitle: "உங்கள் சங்க கணக்கில் உள்நுழையவும்",
+    societyCode: "சங்க குறியீடு",
+    selectSociety: "சங்கத்தை தேர்ந்தெடுக்கவும்",
+    username: "பயனர் பெயர்",
+    password: "கடவுச்சொல்",
+    login: "உள்நுழைக",
+    rememberMe: "நினைவில் வை",
+    forgotPassword: "கடவுச்சொல் மறந்துவிட்டதா?",
+    
+    // Sidebar Navigation
+    dashboard: "டாஷ்போர்டு",
+    members: "உறுப்பினர்கள்",
+    milkCollection: "பால் சேகரிப்பு",
+    purchaseRecords: "கொள்முதல் பதிவுகள்",
+    accountingRecords1: "கணக்கியல் பதிவுகள் 1",
+    accountingRecords2: "கணக்கியல் பதிவுகள் 2",
+    generalSettings: "பொதுவான அமைப்புகள்",
+    purchaseSettings: "கொள்முதல் அமைப்புகள்",
+    createDeductions: "பிடித்தங்கள் உருவாக்க",
+    salesPrice: "விற்பனை விலை",
+    priceList: "விலைப் பட்டியல்",
+    accountingSettings: "கணக்கியல் அமைப்புகள்",
+    purchaseRegisters: "கொள்முதல் பதிவேடுகள்",
+    accountingRegisters: "கணக்கியல் பதிவேடுகள்",
+    salesPage: "விற்பனை பக்கம்",
+    cashDistribution: "பணம் வழங்கசறை",
+    
+    // Section headers
+    records: "பதிவுகள்",
+    settings: "அமைப்புகள்",
+    registers: "பதிவேடுகள்",
+    transactions: "பரிவர்த்தனைகள்",
+    
+    // Members
+    memberNumber: "உறுப்பினர் எண்",
+    memberName: "உறுப்பினர் பெயர்",
+    searchMember: "உறுப்பினர் தேடு...",
+    membersVendors: "உறுப்பினர் மற்றும் வெண்டர்",
+    memberTab: "உறுப்பினர்",
+    vendorTab: "வெண்டர்",
+    totalMembers: "மொத்த உறுப்பினர்கள்",
+    
+    // Member Detail Tabs
+    general: "பொதுவான",
+    memberDetails: "உறுப்பினர்",
+    banking: "வங்கி",
+    contact: "தொடர்பு",
+    deductions: "கறவைகள்",
+    allDetails: "அனைத்தும்",
+    
+    // General Tab
+    accountNo: "கணக்கு எண்",
+    accountHolderName: "கணக்கு வைத்திருப்பவர் பெயர்",
+    bank: "வங்கி",
+    hasAccountInBank: "இவருக்கு வங்கி பட்டொவாமா?",
+    yes: "ஆம்",
+    no: "இல்லை",
+    createNewAccount: "உறுப்பினர் – வங்கி மாற்ற",
+    
+    // Member Tab
+    memberNameEn: "உறுப்பினர் பெயர் (English)",
+    memberNameTa: "உறுப்பினர் பெயர் (தமிழ்)",
+    milkCollectionPlace: "பால் சேகரிக்கும் இடம்",
+    changeMilkPlace: "சேகரிப்பு நிலையை மாற்ற",
+    fatherHusbandName: "தந்தை, கணவர் பெயர்",
+    fatherHusbandNameTa: "தந்தை, கணவர் பெயர் (தமிழ்)",
+    dpuMember: "டி.பி.யூ உறுப்பினர்",
+    dpuNumber: "டி.பி.யூ எண்",
+    
+    // Deductions Tab (Member details)
+    birthDate: "பிறந்த தேதி",
+    societyJoinDate: "சங்கத்தில் சேர்ந்த தேதி",
+    gender: "பாலினம்",
+    category: "வகுப்பு",
+    male: "ஆண்",
+    female: "பெண்",
+    other: "மற்றவை",
+    occupation: "தொழில்",
+    wardName: "வார்டு பெயர்",
+    wardRelation: "வார்டு உறவுமுறை",
+    shareCount: "பங்குகளின் எண்ணிக்கை",
+    shareAmount: "பங்குத்தொகை",
+    isMilkPourer: "இவர் பால் ஊற்றுவரா?",
+    registerAsMember: "இந்த உறுப்பினர் இன்சூலை தான்சுபதிவியேசம் பதிவு",
+    
+    // Banking Tab
+    bankName: "வங்கி பெயர்",
+    branchName: "கிளை பெயர்",
+    accountType: "கணக்கு வகை",
+    ifscCode: "IFSC குறியீடு",
+    savings: "சேமிப்பு",
+    current: "நடப்பு",
+    
+    // Contact Tab
+    mobileNumber: "கைபேசி எண்",
+    altMobileNumber: "மாற்று கைபேசி எண்",
+    email: "மின்னஞ்சல்",
+    address: "முகவரி",
+    village: "கிராமம்",
+    district: "மாவட்டம்",
+    state: "மாநிலம்",
+    pincode: "அஞ்சல் குறியீடு",
+    
+    // Loans
+    loan: "கடன்",
+    loanAccountNo: "கடன் கணக்கு எண்",
+    loanAccountHolder: "கடன் கணக்கின் பெயர்",
+    loanAmount: "கடன் தொகை",
+    loanBank: "வங்கி",
+    
+    // Actions
+    save: "சேமி",
+    delete: "நீக்கு",
+    print: "அச்சி",
+    exit: "வெளியே",
+    edit: "மாற்ற",
+    cancel: "ரத்து",
+    search: "தேடு",
+    viewList: "பட்டியலை பார்க்க",
+    
+    // Dashboard
+    welcomeMessage: "கிராமிய பால்சேடு வரவேற்கிறது",
+    todaysSummary: "இன்றைய சுருக்கம்",
+    totalMembersCount: "மொத்த உறுப்பினர்கள்",
+    activeLoans: "செயலில் உள்ள கடன்கள்",
+    todayCollection: "இன்றைய சேகரிப்பு",
+    totalMilk: "மொத்த பால் (லிட்டர்)",
+    avgFat: "சராசரி கொழுப்பு %",
+    totalAmount: "மொத்த தொகை",
+    recentActivity: "சமீபத்திய செயல்பாடு",
+    quickActions: "விரைவு செயல்கள்",
+    addNewMember: "புதிய உறுப்பினர் சேர்",
+    enterCollection: "சேகரிப்பு பதிவு",
+    viewReports: "அறிக்கைகள் பார்",
+    manageLoan: "கடன் மேலாண்மை",
+    
+    // Milk Collection
+    milkCollectionTitle: "பால் சேகரிப்பு பதிவு",
+    session: "அமர்வு",
+    morning: "காலை",
+    evening: "மாலை",
+    date: "தேதி",
+    selectMember: "உறுப்பினர் தேர்ந்தெடு",
+    quantity: "அளவு (லிட்டர்)",
+    fatPercentage: "கொழுப்பு %",
+    snfPercentage: "SNF %",
+    rate: "விலை (₹/லிட்டர்)",
+    amount: "தொகை (₹)",
+    addEntry: "பதிவு சேர்",
+    collectionRecords: "சேகரிப்பு பதிவுகள்",
+    todaysCollection: "இன்றைய சேகரிப்பு",
+    totalLiters: "மொத்த லிட்டர்",
+    avgFatPercent: "சராசரி கொழுப்பு %",
+    
+    // Misc
+    comingSoon: "விரைவில் வரும்",
+    logout: "வெளியேறு",
+    profile: "சுயவிவரம்",
+    language: "மொழி",
+    noData: "தரவு இல்லை",
+    loading: "ஏற்றுகிறது...",
+  }
+};
